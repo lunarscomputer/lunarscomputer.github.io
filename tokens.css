@@ -1,0 +1,89 @@
+:root {
+  color-scheme: light;
+
+  /* The page palette, exactly as supplied. */
+  --color-paper: #FAFAFA;
+  --color-ink: #000000;
+  --color-ghost: #969696;
+  --color-selection: #0019FF;
+  --color-selection-ink: #FFFFFF;
+
+  /* Derived states stay inside the supplied palette. */
+  --color-rule: color-mix(in srgb, var(--color-ghost) 42%, transparent);
+  --color-hover-fill: color-mix(in srgb, var(--color-ink) 7%, transparent);
+  --color-focus: var(--color-ink);
+
+  --font-mono: "Lunars Mono", "Berkeley Mono Variable", "Berkeley Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --font-display: var(--font-mono);
+  --font-body: var(--font-mono);
+
+  --text-page: 0.75rem;
+  --leading-page: 1.5;
+  --leading-masthead: 1.875;
+
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+
+  --page-padding: 60px;
+  --measure: 50%;
+  --opening-gap: clamp(64px, 14.7vh, 144px);
+  --section-step: 16px;
+  --footer-gap: 44px;
+
+  --dur-micro: 120ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --z-skip: 600;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --color-paper: #0A0A0A;
+    --color-ink: #FFFFFF;
+    --color-ghost: #969696;
+    --color-selection: #0019FF;
+    --color-selection-ink: #FFFFFF;
+    --color-rule: color-mix(in srgb, var(--color-ghost) 42%, transparent);
+    --color-hover-fill: color-mix(in srgb, var(--color-ink) 9%, transparent);
+    --color-focus: var(--color-ink);
+  }
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --color-paper: #FAFAFA;
+  --color-ink: #000000;
+  --color-ghost: #969696;
+  --color-selection: #0019FF;
+  --color-selection-ink: #FFFFFF;
+  --color-rule: color-mix(in srgb, var(--color-ghost) 42%, transparent);
+  --color-hover-fill: color-mix(in srgb, var(--color-ink) 7%, transparent);
+  --color-focus: var(--color-ink);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-paper: #0A0A0A;
+  --color-ink: #FFFFFF;
+  --color-ghost: #969696;
+  --color-selection: #0019FF;
+  --color-selection-ink: #FFFFFF;
+  --color-rule: color-mix(in srgb, var(--color-ghost) 42%, transparent);
+  --color-hover-fill: color-mix(in srgb, var(--color-ink) 9%, transparent);
+  --color-focus: var(--color-ink);
+}
+
+@media (max-width: 60rem) {
+  :root {
+    --page-padding: 40px;
+    --measure: 100%;
+    --opening-gap: 72px;
+  }
+}

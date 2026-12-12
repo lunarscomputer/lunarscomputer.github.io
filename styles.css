@@ -1,0 +1,130 @@
+/* Hallmark · shape: Letter · genre: modern-minimal · theme: Cobalt (deal 2/3, seed official-lunars-computer-company-ffb2·7cbd8af6·2026-12-11·r0) · job: visit
+ * hero: Banner · nav: edge-aligned wordmark and GitHub · footer: colophon · imagery: none · signature: a 12px note held to half the frame, its Markdown marks in ghost
+ * axes: light/mono/cool · posture: restrained · surface: absolute · contrast: supplied palette · copy: verbatim · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E5 S5 R5 V4 · weakest: H, every word is 12px; hierarchy comes from weight, ghost marks, and the opening gap, not size */
+/* Hallmark · waive 7b · stamp declares surface: absolute and the brief pins the exact palette · the supplied palette hex values are the brand, tinting them would break the brief */
+@import url("./tokens.css?v=4");
+@import url("./base.css?v=4");
+
+@font-face {
+  font-family: "Lunars Mono";
+  src: url("./assets/fonts/lunars.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+.page {
+  min-height: 100dvh;
+  background: var(--color-paper);
+  padding: var(--page-padding);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.skip-link {
+  position: fixed;
+  top: var(--space-sm);
+  left: var(--space-sm);
+  z-index: var(--z-skip);
+  padding: var(--space-xs) var(--space-sm);
+  background: var(--color-ink);
+  color: var(--color-paper);
+  text-decoration: none;
+  transform: translateY(calc(-100% - var(--space-lg)));
+  transition: transform var(--dur-micro) var(--ease-out);
+}
+
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
+
+.site-header {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-lg);
+}
+
+.wordmark {
+  font-size: var(--text-page);
+  font-weight: 400;
+  line-height: var(--leading-masthead);
+}
+
+.wordmark span {
+  display: block;
+}
+
+.icon-link {
+  width: 48px;
+  height: 48px;
+  margin: calc(var(--space-sm) * -1) calc(var(--space-sm) * -1) 0 0;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  color: var(--color-ink);
+  border-radius: 2px;
+  transition: background-color var(--dur-micro) var(--ease-out);
+}
+
+.icon-link:hover {
+  background: var(--color-hover-fill);
+}
+
+.icon-link:active {
+  background: var(--color-rule);
+}
+
+.icon-link img,
+.icon-link svg {
+  width: 32px;
+  height: 32px;
+}
+
+main {
+  width: 100%;
+  max-width: var(--measure);
+  margin-top: var(--opening-gap);
+}
+
+.section + .section {
+  margin-top: var(--section-step);
+}
+
+.section h1,
+.section h2 {
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.mark {
+  color: var(--color-ghost);
+  font-weight: 400;
+}
+
+.copy {
+  max-width: 100%;
+}
+
+.copy a,
+.copy a:visited {
+  color: inherit;
+  text-decoration-color: var(--color-ink);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.site-footer {
+  width: 100%;
+  max-width: var(--measure);
+  margin-top: var(--footer-gap);
+}
+
+.note {
+  color: var(--color-ghost);
+}
