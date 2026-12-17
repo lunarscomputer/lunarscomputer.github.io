@@ -1,7 +1,5 @@
 ````
 
-
-
 # Lunars Computer Company
 
 The official website: a single-page, dependency-free site.
